@@ -1,14 +1,14 @@
 # Team and Title Details
 
 ## Distinction Team:
-Bryan Ting
-Wilson To
-Marcus Lai
-Casimir Hii
+* Bryan Ting
+* Wilson To
+* Marcus Lai
+* Casimir Hii
 
-## Title: Operation Hentai
+## Title: Operation KuchingFreshness
 
-# Overview of the gameplay
+# Overview of the system
 # Description:
 
 # Target Platform:
