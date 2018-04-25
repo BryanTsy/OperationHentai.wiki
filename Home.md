@@ -9,13 +9,12 @@
 ## Title: Operation KuchingFreshness
 
 # Overview of the system
+
 # Description:
 
 # Target Platform:
 
 # Visual Style:
-
-# Audio Style:
 
 # User Interface
 
