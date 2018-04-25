@@ -6,16 +6,16 @@
 * Marcus Lai
 * Casimir Hii
 
-## Title: Operation KuchingFreshness
+# ## Title: Operation KuchingFreshness
 
-# Overview of the system
+## Overview of the system
 
-# Description:
+## Description:
 
-# Target Platform:
+## Target Platform:
 
-# Visual Style:
+## Visual Style:
 
-# User Interface
+## User Interface
 
-# Assets
+## Assets
