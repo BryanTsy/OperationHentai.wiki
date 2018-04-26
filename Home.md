@@ -11,11 +11,12 @@
 # Overview of the system
 
 ## Description:
+KuchingFreshness is an apps for customers to order local food cooked with a farm-to-desk style online. It allows the user to choose and order multiple variety of local cuisine and have them delivered to their address. 
 
 ## Target Platform:
 
 ## Visual Style:
 
-## User Interface
+## User Interface:
 
-## Assets
+## How It Works:
