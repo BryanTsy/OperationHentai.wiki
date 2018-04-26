@@ -22,7 +22,7 @@ Minimalist style
 ## User Interface:
 The following UI is just for reference as our future product. 
 
-
+![](images/UI.jpg)
 ![](images/UI2.png)
 
 ## How It Works:
