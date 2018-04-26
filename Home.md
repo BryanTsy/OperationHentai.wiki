@@ -14,14 +14,15 @@
 KuchingFreshness is an apps for customers to order local food cooked with a farm-to-desk style online. It allows the user to choose and order multiple variety of local cuisine and have them delivered to their address. 
 
 ## Target Platform:
-Computer, Android
+Computer
 
 ## Visual Style:
 Minimalist style
 
 ## User Interface:
 The following UI is just for reference as our future product. 
-![](images/UI.jpg)
+
+
 ![](images/UI2.png)
 
 ## How It Works:
