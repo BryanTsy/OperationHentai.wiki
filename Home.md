@@ -20,7 +20,7 @@ Computer
 Minimalist style
 
 ## User Interface:
-The following UI is just for reference as our future product. Its a web-based application.
+The following UI is just for reference as our future product. 
 ![](images/UI.jpg)
 ![](images/UI2.png)
 
